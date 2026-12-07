@@ -1,0 +1,502 @@
+/* ============================================
+   Sistema de Audio para Carros
+   Estilos visuales para interacción de audio
+   ============================================ */
+
+/* Indicador de audio en cada carro */
+.card[data-i] {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card[data-i]:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(153, 25, 48, 0.3);
+}
+
+/* Icono de sonido */
+.card[data-i]::after {
+  content: "🔊";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.5rem;
+  opacity: 0;
+  transform: scale(0);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.card[data-i]:hover::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Estado reproduciendo */
+.card[data-i].playing-sound {
+  animation: carShake 0.5s ease-in-out;
+  box-shadow: 0 0 30px rgba(153, 25, 48, 0.6);
+  border: 2px solid #991930;
+}
+
+.card[data-i].playing-sound::after {
+  content: "🔊";
+  opacity: 1;
+  transform: scale(1.2);
+  animation: soundPulse 0.6s ease-in-out infinite;
+}
+
+/* Animación de vibración del carro */
+@keyframes carShake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-2px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(2px);
+  }
+}
+
+/* Animación de pulso del icono de sonido */
+@keyframes soundPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 0.7;
+  }
+}
+
+/* Ondas de sonido */
+.card[data-i].playing-sound::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: 2px solid #991930;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: soundWave 1s ease-out infinite;
+  pointer-events: none;
+}
+
+@keyframes soundWave {
+  0% {
+    width: 100%;
+    height: 100%;
+    opacity: 1;
+  }
+  100% {
+    width: 150%;
+    height: 150%;
+    opacity: 0;
+  }
+}
+
+/* Botón de control de audio */
+.audio-control {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #991930;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(153, 25, 48, 0.4);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.audio-control:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(153, 25, 48, 0.6);
+}
+
+.audio-control.muted {
+  background: #666;
+}
+
+.audio-control.muted::after {
+  content: "🔇";
+}
+
+.audio-control:not(.muted)::after {
+  content: "🔊";
+}
+
+/* Tooltip de audio */
+.audio-tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.audio-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: rgba(0, 0, 0, 0.9);
+}
+
+.card[data-i]:hover .audio-tooltip {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card[data-i]::after {
+    font-size: 1.2rem;
+    top: 8px;
+    right: 8px;
+  }
+
+  .audio-control {
+    width: 45px;
+    height: 45px;
+    font-size: 1.3rem;
+    bottom: 70px;
+    right: 15px;
+  }
+}
+
+/* Accesibilidad - reducir movimiento */
+@media (prefers-reduced-motion: reduce) {
+  .card[data-i].playing-sound {
+    animation: none;
+  }
+
+  .card[data-i].playing-sound::after {
+    animation: none;
+  }
+
+  .card[data-i].playing-sound::before {
+    animation: none;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   CARROS.CSS — Estilos profesionales para el Garaje del Amor
+   ═══════════════════════════════════════════════════════════ */
+
+/* ─── Tarjetas de carros ─── */
+.car-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-align: center;
+  width: 100%;
+}
+
+.car-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: var(--car-color, #991930);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.3),
+    0 0 30px rgba(153, 25, 48, 0.2);
+}
+
+.car-card__img {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.car-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.car-card:hover .car-card__img img {
+  transform: scale(1.1);
+}
+
+.car-card__fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.car-card__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.car-card:hover .car-card__overlay {
+  opacity: 1;
+}
+
+.car-card__play {
+  font-size: 2.5rem;
+  color: white;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+}
+
+.car-card__info {
+  padding: 16px;
+}
+
+.car-card__name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+  color: #fff;
+}
+
+.car-card__subtitle {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0;
+}
+
+.car-card__tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.car-card:hover .car-card__tooltip {
+  opacity: 1;
+}
+
+/* ─── Dialog del carro ─── */
+.dlg--car {
+  max-width: 600px;
+  border: none;
+  border-radius: 20px;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0f0f23 0%, #1a1a2e 100%);
+  color: white;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+}
+
+.dlg--car::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.dlg__img--car {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.dlg__car-icon {
+  font-size: 1.5rem;
+  margin-right: 8px;
+}
+
+.dlg__car-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--car-color, #991930), #ff6b86);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Poema ─── */
+.poem__title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  font-style: italic;
+  text-align: center;
+  margin: 24px 0 16px 0;
+  color: var(--car-color, #991930);
+  position: relative;
+}
+
+.poem__title::before,
+.poem__title::after {
+  content: "❦";
+  margin: 0 12px;
+  font-size: 1.2rem;
+  opacity: 0.5;
+}
+
+.poem__body {
+  padding: 0 24px;
+}
+
+.poem__verse {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin: 0 0 4px 0;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+}
+
+.poem__break {
+  height: 20px;
+}
+
+.poem__signature {
+  text-align: right;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.3rem;
+  color: var(--car-color, #991930);
+  margin: 24px 24px 16px 0;
+  font-style: italic;
+}
+
+/* ─── Animación de entrada ─── */
+.dlg--car .poem__verse {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInVerse 0.5s ease forwards;
+}
+
+.dlg--car .poem__verse:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.dlg--car .poem__verse:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.dlg--car .poem__verse:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.dlg--car .poem__verse:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.dlg--car .poem__verse:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.dlg--car .poem__verse:nth-child(6) {
+  animation-delay: 0.6s;
+}
+.dlg--car .poem__verse:nth-child(7) {
+  animation-delay: 0.7s;
+}
+.dlg--car .poem__verse:nth-child(8) {
+  animation-delay: 0.8s;
+}
+.dlg--car .poem__verse:nth-child(9) {
+  animation-delay: 0.9s;
+}
+
+@keyframes fadeInVerse {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .car-card__img {
+    height: 140px;
+  }
+
+  .poem__title {
+    font-size: 1.4rem;
+  }
+
+  .poem__verse {
+    font-size: 1rem;
+  }
+
+  .dlg__img--car {
+    height: 180px;
+  }
+}
+
+/* ─── Accesibilidad ─── */
+@media (prefers-reduced-motion: reduce) {
+  .car-card:hover {
+    transform: none;
+  }
+
+  .car-card__play {
+    animation: none;
+  }
+
+  .dlg--car .poem__verse {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
