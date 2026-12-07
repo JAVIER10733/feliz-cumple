@@ -16,6 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/extra.css">
+<!-- ★ Sistema de audio para carros ★ -->
+<link rel="stylesheet" href="css/carros-audios.css">
 </head>
 <body>
 
@@ -69,7 +71,7 @@
     <div class="head">
       <span class="eyebrow">🏎️ Mi garaje de amor</span>
       <h2 id="carros-title">Carros que me recuerdan a ti</h2>
-      <p>Toca uno para leer su carta</p>
+      <p>Toca uno para escuchar su motor y leer su carta</p>
     </div>
     <div class="grid" id="cars" role="list"></div>
   </div>
@@ -373,6 +375,9 @@
   </div>
 </div>
 
+<!-- ★ Sistema de audio para carros ★ -->
+<script src="js/carros-audios.js"></script>
+
 <script>
 (function(){
   'use strict';
@@ -425,23 +430,23 @@
       ['⏳','Tu tiempo','Me lo regalas y es el mejor regalo que tengo.']
     ],
     CARS: [
-      {icon:'🏎️', img:'img/carros/corvette-c7.webp', name:'Corvette C7',
+      {icon:'🏎️', img:'img/carros/corvette-c7.webp', name:'Corvette C7', audioKey:'corvette-c7',
        letter:'Mi amor, el Corvette C7 pasa de 0 a 100 en segundos, pero tú me aceleras el corazón con entrar a la habitación. Me encanta verte manejar con esa seguridad, con una mano en el volante y la otra buscando la mía. Llévame lejos y no me devuelvas nunca. Soy toda tuya, en cada curva y en cada recta. 💖'},
-      {icon:'🚗', img:'img/carros/nissan-370z.webp', name:'Nissan 370Z',
+      {icon:'🚗', img:'img/carros/nissan-370z.webp', name:'Nissan 370Z', audioKey:'nissan-370z',
        letter:'Chocomilk, el 370Z es pura adrenalina, y así me haces sentir cuando me abrazas por la cintura. Quiero perderme contigo en una carretera vacía de noche, con las ventanas abajo y tus besos de copiloto. Eres mi mejor mala decisión y la repetiría mil veces. 🏎️💨'},
-      {icon:'🐎', img:'img/carros/mustang-s550.webp', name:'Mustang S550',
+      {icon:'🐎', img:'img/carros/mustang-s550.webp', name:'Mustang S550', audioKey:'mustang-s550',
        letter:'Tu voz me hace vibrar como el rugido de un Mustang S550 al arrancar. Tienes unas manos que me desarman y una mirada que me deja sin defensas. Ven aquí, bésame despacio y recuérdame por qué soy tuya. Mi corazón es tu garaje y tú tienes las llaves. 🐎💖'},
-      {icon:'🌀', img:'img/carros/mazda-rx7.webp', name:'Mazda RX-7',
+      {icon:'🌀', img:'img/carros/mazda-rx7.webp', name:'Mazda RX-7', audioKey:'mazda-rx7',
        letter:'El RX-7 es único, un motor que ningún otro se atreve a imitar, como tú en mi vida. Nadie me besa como tú, nadie me abraza como tú, nadie me hace temblar como tú. Eres mi obsesión más bonita y no pienso curarme de ti. 🌀💖'},
-      {icon:'🔥', img:'img/carros/mustang-5-0.webp', name:'Mustang Ford 5.0',
+      {icon:'🔥', img:'img/carros/mustang-5-0.webp', name:'Mustang Ford 5.0', audioKey:'mustang-5-0',
        letter:'El Mustang 5.0 deja el asfalto en llamas, y tú dejas mi piel igual cuando me tocas. Quiero tus labios, tus brazos y tus noches enteras, sin prisa y sin relojes. Eres mi fuego favorito y quiero arder en ti toda la vida. 🔥💖'},
-      {icon:'🏁', img:'img/carros/mustang-gt350.webp', name:'GT350 Mustang',
+      {icon:'🏁', img:'img/carros/mustang-gt350.webp', name:'GT350 Mustang', audioKey:'mustang-gt350',
        letter:'El GT350 nació para llevar todo al límite, y contigo quiero vivir así: sin miedo y sin freno. Me vuelves intrépida, atrevida y tuya. Cada beso contigo es una vuelta rápida que no quiero que termine. 🏁💖'},
-      {icon:'😈', img:'img/carros/charger-hellcat.webp', name:'Charger SRT Hellcat Redeye',
+      {icon:'😈', img:'img/carros/charger-hellcat.webp', name:'Charger SRT Hellcat Redeye', audioKey:'charger-hellcat',
        letter:'El Hellcat tiene 797 caballos, pero tú tienes poder sobre cada latido mío. Eres mi demonio favorito, el que me tienta y me hace pedirte otro beso, y otro más. Si el infierno es estar así de enamorada de ti, quémame despacio. 😈💖'},
-      {icon:'🎯', img:'img/carros/bmw-m4.webp', name:'BMW M4 G80',
+      {icon:'🎯', img:'img/carros/bmw-m4.webp', name:'BMW M4 G80', audioKey:'bmw-m4',
        letter:'El BMW M4 es perfecto en cada curva, y tú en cada detalle que me enamora: tu cuello, tu risa, tu mirada cuando crees que no te veo. Quiero ser tu lugar favorito y tu antojo de todas las noches. Eres mío y yo soy tuya, así de simple. 🎯💖'},
-      {icon:'🛣️', img:'img/carros/bmw-m3.webp', name:'BMW M3 G80',
+      {icon:'🛣️', img:'img/carros/bmw-m3.webp', name:'BMW M3 G80', audioKey:'bmw-m3',
        letter:'El BMW M3 es mi futuro contigo: elegante, poderoso y con muchísimo camino por delante. Quiero despertar a tu lado cada mañana y dormirme en tu pecho cada noche. Eres mi destino final, mi hogar y mi para siempre. Te amo con locura y con el alma entera. 🛣️💖'}
     ],
     SONGS: [
@@ -616,12 +621,17 @@
     $('songs').innerHTML = DATA.SONGS.map(s => card('🎵', s[0], s[1] + ' — ' + s[2])).join('');
     $('prom').innerHTML = DATA.PROMISES.map(p => `<div class="item" role="listitem"><span>${p[0]}</span><p>${p[1]}</p></div>`).join('');
 
-    $('cars').innerHTML = DATA.CARS.map((c, i) => 
-      `<button class="card" data-i="${i}" role="listitem">` +
-      `<div class="carro-img"><img src="${c.img}" alt="${c.name}" loading="lazy" ` +
-      `onerror="this.parentNode.innerHTML='<span class=ic>${c.icon}</span>'"></div>` +
-      `<h3>${c.name}</h3><p>Leer carta 💌</p></button>`
-    ).join('');
+    // ★ Render de carros con audio integrado ★
+    $('cars').innerHTML = DATA.CARS.map((c, i) => {
+      const audioKey = c.audioKey || AudioCarros.getAudioFileName(c.name);
+      return `<button class="card" data-i="${i}" data-audio="${audioKey}" role="listitem" aria-label="${c.name} - Toca para escuchar y leer carta">` +
+        `<div class="carro-img"><img src="${c.img}" alt="${c.name}" loading="lazy" ` +
+        `onerror="this.parentNode.innerHTML='<span class=ic>${c.icon}</span>'"></div>` +
+        `<h3>${c.name}</h3>` +
+        `<p>🔊 Escuchar motor | Leer carta 💌</p>` +
+        `<span class="audio-tooltip">Toca para escuchar el ${c.name}</span>` +
+        `</button>`;
+    }).join('');
 
     $('tl').innerHTML = DATA.HISTORIA.map(e => 
       `<div class="ev" role="listitem"><h3>${e[0]} ${e[1]}</h3><p>${e[2]}</p></div>`
@@ -655,14 +665,26 @@
   }
 
   function setupEvents() {
+    // ★ Event listener de carros con audio integrado ★
     $('cars').addEventListener('click', (e) => {
       const b = e.target.closest('[data-i]');
       if (!b) return;
+      
+      const audioKey = b.dataset.audio;
       const c = DATA.CARS[b.dataset.i];
-      $('dt').textContent = c.name;
-      $('dp').textContent = c.letter;
-      $('di').innerHTML = `<img src="${c.img}" alt="${c.name}" onerror="this.outerHTML='<span class=ic>${c.icon}</span>'">`;
-      $('dlg').showModal();
+      
+      // Reproducir sonido del carro
+      if (audioKey && typeof AudioCarros !== 'undefined') {
+        AudioCarros.playCarSound(audioKey, b);
+      }
+      
+      // Mostrar carta después de un pequeño delay
+      setTimeout(() => {
+        $('dt').textContent = c.name;
+        $('dp').textContent = c.letter;
+        $('di').innerHTML = `<img src="${c.img}" alt="${c.name}" onerror="this.outerHTML='<span class=ic>${c.icon}</span>'">`;
+        $('dlg').showModal();
+      }, 500);
     });
     $('dx').onclick = () => $('dlg').close();
 
