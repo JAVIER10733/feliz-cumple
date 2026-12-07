@@ -1,0 +1,59 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "text": "¿Qué es lo que más te gusta de tu pequeña?",
+            "options": [
+                { "text": "Todo, absolutamente todo", "value": 10 },
+                { "text": "Su sonrisa y su forma de ser", "value": 8 },
+                { "text": "Que me aguante los chistes", "value": 5 },
+                { "text": "Que es el amor de mi vida", "value": 10 }
+            ]
+        },
+        {
+            "id": 2,
+            "text": "¿Cuánto me extrañas cuando no estamos juntos?",
+            "options": [
+                { "text": "Cada segundo que pasa", "value": 10 },
+                { "text": "Demasiado, es un dolor físico", "value": 8 },
+                { "text": "Un poquito, pero se pasa", "value": 5 },
+                { "text": "Mi alma te busca constantemente", "value": 10 }
+            ]
+        },
+        {
+            "id": 3,
+            "text": "¿Qué harías si te doy un beso sorpresa?",
+            "options": [
+                { "text": "Devolverlo con el doble de amor", "value": 10 },
+                { "text": "Sonreír como tonto y abrazarte", "value": 8 },
+                { "text": "Me sorprendería un poco", "value": 5 },
+                { "text": "Pedir uno más, y otro, y otro...", "value": 10 }
+            ]
+        },
+        {
+            "id": 4,
+            "text": "¿Cómo definirías nuestro amor en una palabra?",
+            "options": [
+                { "text": "Incondicional", "value": 10 },
+                { "text": "Eterno", "value": 10 },
+                { "text": "Mágico", "value": 8 },
+                { "text": "Bonito", "value": 5 }
+            ]
+        },
+        {
+            "id": 5,
+            "text": "¿Estás listo para muchos años más juntos?",
+            "options": [
+                { "text": "Sí, toda la vida y más", "value": 10 },
+                { "text": "Por supuesto, mi pequeña", "value": 10 },
+                { "text": "Claro que sí, te amo", "value": 8 },
+                { "text": "No puedo esperar a envejecer contigo", "value": 10 }
+            ]
+        }
+    ],
+    "results": [
+        { "min": 40, "max": 50, "message": "¡Eres el amor de mi vida! 💖🏎️" },
+        { "min": 30, "max": 39, "message": "¡Me amas muchísimo! 💖" },
+        { "min": 0, "max": 29, "message": "¡Aún puedes mejorar! 😜💖" }
+    ]
+}

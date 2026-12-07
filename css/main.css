@@ -1,0 +1,77 @@
+/* ═══════════════════════════════════════════════════════
+   MAIN CSS - ENTRY POINT
+   ═══════════════════════════════════════════════════════ */
+
+@import "base.css";
+@import "layout.css";
+@import "componentes.css";
+@import "animaciones.css";
+@import "style.css";
+
+/* Pages */
+@import "pages/razones.css";
+@import "pages/timeline.css";
+@import "pages/galeria.css";
+@import "pages/constelacion.css";
+@import "pages/quiz.css";
+@import "pages/carta.css";
+@import "pages/playlist.css";
+@import "pages/promesas.css";
+@import "pages/sorpresa.css";
+@import "pages/mensaje.css";
+@import "pages/juego.css";
+@import "pages/carros.css";
+
+/* ★ Utilidades */
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+
+.mt-1 {
+  margin-top: var(--space-sm);
+}
+.mt-2 {
+  margin-top: var(--space-md);
+}
+.mt-3 {
+  margin-top: var(--space-lg);
+}
+.mt-4 {
+  margin-top: var(--space-xl);
+}
+
+.mb-1 {
+  margin-bottom: var(--space-sm);
+}
+.mb-2 {
+  margin-bottom: var(--space-md);
+}
+.mb-3 {
+  margin-bottom: var(--space-lg);
+}
+.mb-4 {
+  margin-bottom: var(--space-xl);
+}
+
+.hidden {
+  display: none !important;
+}
+.visible {
+  display: block !important;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .container {
+    padding: 0 var(--space-sm);
+  }
+}

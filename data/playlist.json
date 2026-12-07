@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "icon": "🎵",
+        "title": "Perfect",
+        "artist": "Ed Sheeran",
+        "reason": "Porque eres perfecto para mí.",
+        "metaphor": "Como un auto perfectamente afinado."
+    },
+    {
+        "id": 2,
+        "icon": "🎵",
+        "title": "A Thousand Years",
+        "artist": "Christina Perri",
+        "reason": "Te amaría por mil años más.",
+        "metaphor": "Un amor que dura más que cualquier motor."
+    },
+    {
+        "id": 3,
+        "icon": "🎵",
+        "title": "Solamente Tú",
+        "artist": "Pablo Alborán",
+        "reason": "Solo tú haces que mi mundo gire.",
+        "metaphor": "Eres el único combustible que necesito."
+    },
+    {
+        "id": 4,
+        "icon": "🎵",
+        "title": "Contigo",
+        "artist": "Alejandro Sanz",
+        "reason": "Quiero estar contigo en cada momento.",
+        "metaphor": "Contigo, cada viaje es una aventura."
+    },
+    {
+        "id": 5,
+        "icon": "🎵",
+        "title": "Hasta el Amanecer",
+        "artist": "Nicky Jam",
+        "reason": "Mis noches favoritas son hablando contigo.",
+        "metaphor": "Nuestras noches son como una carrera nocturna."
+    },
+    {
+        "id": 6,
+        "icon": "🎵",
+        "title": "Te Regalo",
+        "artist": "Carlos Rivera",
+        "reason": "Te regalo mi corazón entero.",
+        "metaphor": "Mi corazón es tuyo, como un auto clásico."
+    }
+]

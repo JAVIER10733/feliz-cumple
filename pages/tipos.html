@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Los diferentes tipos de amor que siento por ti, Chocomilk 💖🏎️">
+    <meta name="theme-color" content="#390007">
+    <title>Tipos de Amor 💖🏎️ | Para Chocomilk</title>
+    
+    <link rel="icon" type="image/svg+xml" href="../img/icons/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body class="theme-romantic">
+
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="../index.html" class="header__logo">
+                <img src="../img/icons/logo.svg" alt="Logo" width="40" height="40">
+                <div class="header__brand">
+                    <h1 class="header__title">Para Chocomilk 💖</h1>
+                    <span class="header__subtitle">◆ De tu pequeña ◆</span>
+                </div>
+            </a>
+            <nav class="nav" aria-label="Navegación principal">
+                <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav__list" id="navList">
+                    <li><a href="../index.html" class="nav__link">Inicio</a></li>
+                    <li><a href="tipos.html" class="nav__link active">Tipos</a></li>
+                    <li><a href="recetas.html" class="nav__link">Recetas</a></li>
+                    <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO DE PÁGINA -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero__content">
+                <span class="eyebrow">🏎️ El amor en todas sus velocidades</span>
+                <h2 class="page-hero__title">Tipos de Amor</h2>
+                <p class="page-hero__description">
+                    Porque lo que siento por ti no cabe en una sola palabra, Chocomilk. 
+                    Es como un motor que nunca se detiene. 💖
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GRID DE TIPOS -->
+    <section class="types-section section">
+        <div class="container">
+            <div class="types-grid" id="typesGrid">
+                <!-- Generado desde data/tipos.json -->
+            </div>
+            
+            <template id="typeCardTemplate">
+                <article class="type-card" data-tilt>
+                    <div class="type-card__icon"></div>
+                    <h3 class="type-card__title"></h3>
+                    <p class="type-card__greek"></p>
+                    <p class="type-card__description"></p>
+                    <div class="type-card__metaphor">
+                        <span class="type-card__metaphor-icon">🏎️</span>
+                        <p class="type-card__metaphor-text"></p>
+                    </div>
+                </article>
+            </template>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <img src="../img/icons/logo.svg" alt="Logo" width="50" height="50">
+                    <div class="footer__info">
+                        <h3 class="footer__title">Para Ti, Mi Amor 💖</h3>
+                        <p class="footer__description">Un pedacito de mi corazón en forma de página web.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Hecho con 💖 por tu pequeña</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

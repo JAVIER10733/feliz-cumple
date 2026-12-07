@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "icon": "📸",
+        "caption": "Nuestra primera foto juntos",
+        "rotation": -3,
+        "category": "recuerdos"
+    },
+    {
+        "id": 2,
+        "icon": "🌅",
+        "caption": "Ese atardecer increíble",
+        "rotation": 2,
+        "category": "momentos"
+    },
+    {
+        "id": 3,
+        "icon": "😂",
+        "caption": "Risas que no se olvidan",
+        "rotation": -1,
+        "category": "diversion"
+    },
+    {
+        "id": 4,
+        "icon": "🎂",
+        "caption": "Celebrando tu vida",
+        "rotation": 4,
+        "category": "celebraciones"
+    },
+    {
+        "id": 5,
+        "icon": "✈️",
+        "caption": "Próxima aventura juntos",
+        "rotation": -2,
+        "category": "aventuras"
+    },
+    {
+        "id": 6,
+        "icon": "💖",
+        "caption": "Simplemente nosotros",
+        "rotation": 3,
+        "category": "amor"
+    }
+]

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f2f7"/>
+      <stop offset="100%" stop-color="#dae0ec"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#991930"/>
+      <stop offset="50%" stop-color="#c42a47"/>
+      <stop offset="100%" stop-color="#ff6b86"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#991930" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#991930" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#991930" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Corazones decorativos de fondo -->
+  <circle cx="150" cy="100" r="8" fill="#991930" opacity="0.2"/>
+  <circle cx="1050" cy="150" r="12" fill="#991930" opacity="0.15"/>
+  <circle cx="200" cy="500" r="6" fill="#c42a47" opacity="0.2"/>
+  <circle cx="1000" cy="480" r="10" fill="#991930" opacity="0.15"/>
+  <circle cx="600" cy="80" r="5" fill="#991930" opacity="0.2"/>
+  <circle cx="400" cy="550" r="7" fill="#c42a47" opacity="0.15"/>
+
+  <!-- Corazón central grande -->
+  <path d="M 600 380 C 600 380, 420 280, 420 200 C 420 150, 460 120, 510 120 C 550 120, 580 140, 600 160 C 620 140, 650 120, 690 120 C 740 120, 780 150, 780 200 C 780 280, 600 380, 600 380 Z" 
+        fill="url(#heart)" opacity="0.9"/>
+
+  <!-- Brillo del corazón -->
+  <ellipse cx="520" cy="200" rx="30" ry="20" fill="#fff" opacity="0.3" transform="rotate(-25 520 200)"/>
+
+  <!-- Carretera sutil -->
+  <line x1="200" y1="560" x2="1000" y2="560" stroke="url(#road)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Título -->
+  <text x="600" y="470" font-family="Georgia, serif" font-size="64" font-weight="bold" 
+        fill="#991930" text-anchor="middle">Para Chocomilk 💖</text>
+
+  <!-- Subtítulo -->
+  <text x="600" y="520" font-family="Arial, sans-serif" font-size="26" 
+        fill="#6d5359" text-anchor="middle">Un regalo hecho con amor por tu pequeña</text>
+
+  <!-- Decoración -->
+  <text x="600" y="580" font-size="36" text-anchor="middle" opacity="0.8">🏎️ 💌 🎂</text>
+</svg>

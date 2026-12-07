@@ -1,0 +1,97 @@
+/* ═══════════════════════════════════════════════════════
+   POEMA GENERATOR SECTION
+   ═══════════════════════════════════════════════════════ */
+
+.poem-section {
+  padding: var(--space-3xl) 0;
+  background: var(--gradient-soft);
+}
+
+.poem-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: var(--color-white);
+  padding: var(--space-3xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--color-gray-light);
+}
+
+.poem-container::before {
+  content: "🏎️";
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  font-size: 8rem;
+  opacity: 0.05;
+  transform: rotate(15deg);
+}
+
+.poem-text {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--space-xl);
+  font-family: var(--font-serif);
+}
+
+.poem-verse {
+  font-size: 1.5rem;
+  color: var(--color-dark);
+  line-height: 1.8;
+  margin-bottom: var(--space-md);
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.poem-verse--start {
+  font-style: italic;
+  color: var(--color-red);
+}
+
+.poem-verse--middle {
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.poem-verse--end {
+  font-family: var(--font-script);
+  font-size: 2rem;
+  color: var(--color-red);
+  margin-top: var(--space-lg);
+}
+
+/* Animación de entrada */
+.fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .poem-verse {
+    font-size: 1.25rem;
+  }
+
+  .poem-verse--middle {
+    font-size: 1.5rem;
+  }
+
+  .poem-verse--end {
+    font-size: 1.75rem;
+  }
+}

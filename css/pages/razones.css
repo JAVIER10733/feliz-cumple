@@ -1,0 +1,98 @@
+/* ═══════════════════════════════════════════════════════
+   RAZONES SECTION
+   ═══════════════════════════════════════════════════════ */
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.reason-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.reason-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-red);
+  box-shadow: var(--shadow-lg);
+}
+
+.reason-card:focus-within {
+  border-color: var(--color-red);
+}
+
+.reason-card__number {
+  display: inline-block;
+  font-family: var(--font-serif);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-red);
+  margin-bottom: var(--space-sm);
+}
+
+.reason-card__icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-sm);
+  display: block;
+}
+
+.reason-card__title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.reason-card__text {
+  font-size: 0.9rem;
+  color: var(--color-dark);
+  opacity: 0.8;
+  line-height: 1.6;
+  margin-bottom: var(--space-sm);
+}
+
+.reason-card__metaphor {
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--color-red);
+  opacity: 0.85;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .reasons-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .reason-card__icon {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .reasons-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reason-card {
+    transition: none;
+  }
+
+  .reason-card:hover {
+    transform: none;
+  }
+}

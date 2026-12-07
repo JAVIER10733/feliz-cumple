@@ -1,0 +1,113 @@
+/* ═══════════════════════════════════════════════════════
+   CONSTELACIÓN SECTION
+   ═══════════════════════════════════════════════════════ */
+
+.constellation-map {
+  position: relative;
+  background: var(--gradient-dark);
+  border-radius: var(--radius-xl);
+  min-height: 400px;
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+}
+
+.constellation-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.constellation-lines line {
+  stroke: rgba(240, 242, 247, 0.2);
+  stroke-width: 1;
+}
+
+.constellation-stars {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.star,
+.constellation-star,
+.constellation-stars button {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: var(--color-white);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  box-shadow:
+    0 0 12px rgba(240, 242, 247, 0.8),
+    0 0 24px rgba(153, 25, 48, 0.4);
+  animation: twinkle 3s ease-in-out infinite;
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
+  transform: translate(-50%, -50%);
+}
+
+.star:hover,
+.constellation-star:hover,
+.constellation-stars button:hover {
+  transform: translate(-50%, -50%) scale(1.6);
+  box-shadow:
+    0 0 20px rgba(240, 242, 247, 1),
+    0 0 40px rgba(153, 25, 48, 0.8);
+}
+
+.star:focus-visible,
+.constellation-star:focus-visible,
+.constellation-stars button:focus-visible {
+  outline: 2px solid var(--color-red);
+  outline-offset: 4px;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (min-width: 768px) {
+  .constellation-map {
+    min-height: 500px;
+  }
+
+  .star,
+  .constellation-star,
+  .constellation-stars button {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .constellation-map {
+    min-height: 600px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star,
+  .constellation-star,
+  .constellation-stars button {
+    animation: none;
+    opacity: 1;
+    transition: none;
+  }
+
+  .star:hover,
+  .constellation-star:hover,
+  .constellation-stars button:hover {
+    transform: none;
+  }
+}

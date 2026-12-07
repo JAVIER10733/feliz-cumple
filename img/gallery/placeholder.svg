@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+    <defs>
+        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f0f2f7" />
+            <stop offset="100%" stop-color="#dae0ec" />
+        </linearGradient>
+    </defs>
+    <rect width="400" height="400" fill="url(#bg)" />
+    <text x="200" y="200" font-family="Arial" font-size="80" text-anchor="middle" fill="#991930"
+        opacity="0.4">📸
+    </text>
+    <text x="200" y="260" font-family="Arial" font-size="20" text-anchor="middle" fill="#6d5359"
+        opacity="0.6">Foto pendiente
+    </text>
+</svg>

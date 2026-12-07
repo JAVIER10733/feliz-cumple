@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "date": "El primer día",
+        "title": "Nos conocimos",
+        "description": "El destino puso nuestros caminos juntos y mi vida cambió para siempre.",
+        "icon": "🏁"
+    },
+    {
+        "id": 2,
+        "date": "La primera charla",
+        "title": "Horas hablando",
+        "description": "Descubrimos que teníamos tanto en común y que no queríamos dejar de hablar.",
+        "icon": "💬"
+    },
+    {
+        "id": 3,
+        "date": "El primer 'te quiero'",
+        "title": "Mariposas a mil",
+        "description": "El momento en que supe que esto era real y que mi corazón era tuyo.",
+        "icon": "💖"
+    },
+    {
+        "id": 4,
+        "date": "Nuestra primera cita",
+        "title": "Magia pura",
+        "description": "Todo fue perfecto, nervios, risas y la certeza de que quería más de ti.",
+        "icon": "🌹"
+    },
+    {
+        "id": 5,
+        "date": "El primer abrazo",
+        "title": "Mi lugar seguro",
+        "description": "Sentir tu calor fue como volver a casa después de un largo viaje.",
+        "icon": "🤗"
+    },
+    {
+        "id": 6,
+        "date": "Hoy y siempre",
+        "title": "Construyendo el futuro",
+        "description": "Cada día a tu lado es mi nuevo momento favorito. Te amo, Chocomilk.",
+        "icon": "🚀"
+    }
+]

@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="El regalo de cumpleaños para Chocomilk 💖 - Hecho con amor por tu pequeña">
+<meta name="theme-color" content="#991930">
+<meta name="author" content="Tu pequeña">
+<meta property="og:title" content="Para Chocomilk 💖 | Feliz cumpleaños">
+<meta property="og:description" content="Un regalo especial hecho con todo el amor">
+<meta property="og:type" content="website">
+<title>Para Chocomilk 💖 | Feliz cumpleaños</title>
+<link rel="icon" type="image/svg+xml" href="img/icons/logo.svg">
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" as="style">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+
+<canvas id="cv" aria-hidden="true"></canvas>
+<div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+<header class="hero" id="inicio" role="banner">
+  <div class="wrap">
+    <img class="hero__logo" src="img/icons/logo.svg" alt="Logo" width="64" height="64" onerror="this.style.display='none'">
+    <span class="eyebrow" id="tag">Un regalo hecho con amor</span>
+    <h1 id="ttl">Para Chocomilk</h1>
+    <p id="sub">Este rincón existe por una razón: tú. Falta poco para tu día especial.</p>
+    <div class="cd" id="cd" aria-label="Cuenta regresiva al cumpleaños" role="timer">
+      <div><b id="d" aria-label="Días">0</b><small>Días</small></div>
+      <div><b id="h" aria-label="Horas">0</b><small>Horas</small></div>
+      <div><b id="m" aria-label="Minutos">0</b><small>Min</small></div>
+      <div><b id="s" aria-label="Segundos">0</b><small>Seg</small></div>
+    </div>
+    <p class="love" id="love" aria-live="polite"></p>
+    <a class="btn" href="#razones" aria-label="Empezar a ver el regalo">Empezar 💌</a>
+  </div>
+</header>
+
+<main id="main-content">
+
+<section id="historia" aria-labelledby="historia-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Nuestro camino</span>
+      <h2 id="historia-title">Nuestra historia</h2>
+      <p>Cada momento contigo es mi favorito</p>
+    </div>
+    <div class="tl" id="tl" role="list"></div>
+  </div>
+</section>
+
+<section id="razones" aria-labelledby="razones-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">El porqué</span>
+      <h2 id="razones-title">Razones por las que te amo</h2>
+      <p>Podría escribir un millón, pero aquí van algunas</p>
+    </div>
+    <div class="grid" id="reasons" role="list"></div>
+  </div>
+</section>
+
+<section id="carros" aria-labelledby="carros-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">🏎️ Mi garaje de amor</span>
+      <h2 id="carros-title">Carros que me recuerdan a ti</h2>
+      <p>Toca uno para leer su carta</p>
+    </div>
+    <div class="grid" id="cars" role="list"></div>
+  </div>
+</section>
+
+<dialog id="dlg">
+  <div class="dlg__img" id="di"></div>
+  <h3 id="dt"></h3>
+  <p id="dp"></p>
+  <button class="btn" id="dx">Cerrar</button>
+</dialog>
+
+<section id="cuando" aria-labelledby="cuando-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Cartas</span>
+      <h2 id="cuando-title">Ábrelo cuando...</h2>
+      <p>Una carta para cada momento</p>
+    </div>
+    <div class="grid" id="when" role="list"></div>
+  </div>
+</section>
+
+<section id="lista" aria-labelledby="lista-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Planes</span>
+      <h2 id="lista-title">Lo que quiero hacer contigo</h2>
+      <p>Toca para marcar lo que vamos cumpliendo</p>
+    </div>
+    <div class="todo" id="todo" role="list"></div>
+  </div>
+</section>
+
+<section id="test" aria-labelledby="test-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Descúbrelo</span>
+      <h2 id="test-title">El Test del Amor</h2>
+      <p>¿Qué tanto me amas? Responde con sinceridad</p>
+    </div>
+    <div class="quiz">
+      <div class="bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><i id="qb"></i></div>
+      <h3 id="qq"></h3>
+      <div class="opts" id="qo" role="radiogroup"></div>
+    </div>
+  </div>
+</section>
+
+<section id="carta" aria-labelledby="carta-title">
+  <div class="wrap">
+    <article class="paper">
+      <h2 id="carta-title">Mi amor, Chocomilk:</h2>
+      <p>No sé cómo empezar esta carta sin sonreír al pensar en ti. Es curioso cómo algo tan simple como escribir tu nombre en un papel me hace sentir que el mundo entero cabe en una sola palabra: tú.</p>
+      <p>Desde que llegaste a mi vida, todo tiene más color, más sentido y más música. Antes de ti, los días pasaban; ahora los días se sienten. Cada amanecer es una oportunidad para descubrirte de nuevo, y cada noche es un recordatorio de que elegí a la persona correcta.</p>
+      <p>Haces que los días normales se sientan mágicos. Me encanta cómo ríes —esa risa que se te escapa sin permiso—, cómo piensas, cómo me miras cuando crees que no te veo. Me encanta cómo me haces sentir: vista, escuchada, amada.</p>
+      <p>Admiro tu fuerza, tu bondad y tu forma de ver el mundo. Admiro cómo te levantas después de cada caída, cómo eliges ser bueno incluso cuando no es fácil, cómo haces que los demás se sientan importantes sin siquiera intentarlo. Eres mi ejemplo favorito de lo que significa ser una buena persona.</p>
+      <p>Tu pequeña estará aquí en las buenas y en las no tan buenas. En las buenas, para celebrar contigo, para reír hasta que nos duela el estómago. En las no tan buenas, para sostener tu mano en silencio, para recordarte que no estás solo, para ser tu refugio cuando el mundo pese demasiado. Estaré aquí. Siempre.</p>
+      <p>Gracias por existir, por elegirme y por amarme como lo haces. Gracias por los pequeños detalles que no se te escapan, por las palabras que dices cuando más las necesito, por los abrazos que duran exactamente lo que tienen que durar. Gracias por ser mi lugar favorito en todo el mundo.</p>
+      <p><b>Te amo hoy, mañana y siempre. 💖</b></p>
+      <p class="sig">Tu pequeña 💌</p>
+    </article>
+  </div>
+</section>
+
+<section id="playlist" aria-labelledby="playlist-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Música</span>
+      <h2 id="playlist-title">Nuestra Playlist</h2>
+      <p>Canciones que me recuerdan a ti</p>
+    </div>
+    <div class="grid" id="songs" role="list"></div>
+  </div>
+</section>
+
+<section id="promesas" aria-labelledby="promesas-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Juramentos</span>
+      <h2 id="promesas-title">Mis promesas para ti</h2>
+      <p>Palabras que tu pequeña cumple con el alma</p>
+    </div>
+    <div class="list" id="prom" role="list"></div>
+  </div>
+</section>
+
+<section id="sorpresa" class="locked-section" aria-labelledby="sorpresa-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Regalo</span>
+      <h2 id="sorpresa-title">Caja sorpresa</h2>
+      <p id="gp">🔒 Se desbloquea el 31 de diciembre a las 12:00 AM</p>
+    </div>
+    <button class="gift locked-btn" id="gift" aria-label="Abrir regalo sorpresa" aria-disabled="true">🎁</button>
+    <div class="grid hide" id="coupons" role="list"></div>
+  </div>
+</section>
+
+<section id="mensaje" class="locked-section" aria-labelledby="mensaje-title">
+  <div class="wrap">
+    <article class="paper locked" id="msg">
+      <div class="lock" role="status">🔒 Se desbloquea el 31 de diciembre a las 12:00 AM</div>
+      <div class="in" id="msgin">
+        <h2 id="mensaje-title">Un mensaje especial</h2>
+        <p>Este texto es solo de relleno y no dice nada importante. Lo bueno llega cuando termine la cuenta regresiva.</p>
+        <p>Falta poco para que puedas leer lo que preparé con mucho cariño para ti en este día.</p>
+        <p>Ten paciencia y vuelve cuando llegue la fecha indicada en el candado de arriba.</p>
+        <p>Aquí aparecerá tu mensaje de cumpleaños, escrito con todo el amor del mundo.</p>
+        <p class="sig">Con cariño</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="frases" aria-labelledby="frases-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Para ti</span>
+      <h2 id="frases-title">Una frase de amor</h2>
+      <p>Toca el botón cuando quieras una</p>
+    </div>
+    <p class="phrase" id="phr" aria-live="polite">Aquí aparecerá una frase para ti 💖</p>
+    <button class="btn" id="ph" aria-label="Generar nueva frase de amor">Dame una frase 💌</button>
+  </div>
+</section>
+
+<section id="juego" aria-labelledby="juego-title">
+  <div class="wrap game">
+    <div class="head">
+      <span class="eyebrow">Un reto</span>
+      <h2 id="juego-title">¿Me quieres?</h2>
+      <p>Intenta presionar "No" (si puedes)</p>
+    </div>
+    <div id="gq">
+      <div class="row">
+        <button class="btn" id="yes" aria-label="Sí, te amo">¡Sí, te amo! ❤️</button>
+        <button class="btn alt" id="no" aria-label="No">No 😢</button>
+      </div>
+    </div>
+    <div class="hide" id="gok" role="status">
+      <h2>¡Sabía que dirías que sí! 💖</h2>
+      <p>Te amo infinitamente, mi Chocomilk hermoso.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" aria-labelledby="galeria-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Momentos</span>
+      <h2 id="galeria-title">Galería de recuerdos</h2>
+      <p>Cada foto es un pedacito de nuestra historia</p>
+    </div>
+    <div class="gallery" id="gallery" role="list"></div>
+  </div>
+</section>
+
+<section id="capsula" aria-labelledby="capsula-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Futuro</span>
+      <h2 id="capsula-title">Cápsula del tiempo</h2>
+      <p>Mensajes que guardaremos para el futuro</p>
+    </div>
+    <div class="capsule" id="capsule" role="list"></div>
+  </div>
+</section>
+
+<!-- ★ NUEVAS SECCIONES ROMÁNTICAS ★ -->
+
+<section id="ruleta" aria-labelledby="ruleta-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">🎡 Un juego entre nosotros</span>
+      <h2 id="ruleta-title">La Ruleta del Amor</h2>
+      <p>Gírala y haz lo que te diga, sin trampas</p>
+    </div>
+    <div class="wheel-wrap">
+      <div class="wheel-pointer" aria-hidden="true">▼</div>
+      <div class="wheel" id="wheel">
+        <div class="wheel-segment"><span>💋 Un beso</span></div>
+        <div class="wheel-segment"><span>🫂 Un abrazo</span></div>
+        <div class="wheel-segment"><span>🎵 Una canción</span></div>
+        <div class="wheel-segment"><span>💌 Un piropo</span></div>
+        <div class="wheel-segment"><span>🌹 Una flor</span></div>
+        <div class="wheel-segment"><span>💞 Un baile</span></div>
+        <div class="wheel-segment"><span>🍫 Un antojo</span></div>
+        <div class="wheel-segment"><span>🌙 Una noche</span></div>
+      </div>
+    </div>
+    <button class="btn" id="spin">Girar la ruleta 🎡</button>
+    <p class="wheel-result" id="wheelResult" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="numero" aria-labelledby="numero-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">💞 Nuestro número</span>
+      <h2 id="numero-title">Nuestra historia en números</h2>
+      <p>Pequeñas estadísticas de nuestro amor</p>
+    </div>
+    <div class="numbers" id="numbers"></div>
+  </div>
+</section>
+
+<section id="deseos" aria-labelledby="deseos-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">⭐ Un deseo para nosotros</span>
+      <h2 id="deseos-title">Estrella de Deseos</h2>
+      <p>Escribe un deseo para nuestro futuro y se guardará aquí</p>
+    </div>
+    <div class="wish-box">
+      <input type="text" id="wishInput" placeholder="Escribe tu deseo aquí... 💫" maxlength="120" aria-label="Escribe un deseo">
+      <button class="btn" id="wishBtn">Pedir un deseo ⭐</button>
+    </div>
+    <div class="wishes" id="wishes"></div>
+  </div>
+</section>
+
+<section id="luna" aria-labelledby="luna-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">✈️ Destinos soñados</span>
+      <h2 id="luna-title">Nuestra Luna de Miel</h2>
+      <p>Los lugares donde quiero envejecer contigo</p>
+    </div>
+    <div class="grid" id="honeymoon"></div>
+  </div>
+</section>
+
+<section id="preguntas" aria-labelledby="preguntas-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">💭 Para conocernos más</span>
+      <h2 id="preguntas-title">36 Preguntas para enamorarse</h2>
+      <p>Toca una para verla, guárdenla para una noche larga</p>
+    </div>
+    <div class="question-card">
+      <div class="question-number" id="qNum">Pregunta 1</div>
+      <p class="question-text" id="qText">Presiona el botón para empezar 💖</p>
+      <button class="btn" id="qBtn">Siguiente pregunta 💭</button>
+    </div>
+  </div>
+</section>
+
+<section id="acertijo" aria-labelledby="acertijo-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">🔐 Un secreto para ti</span>
+      <h2 id="acertijo-title">El Acertijo del Amor</h2>
+      <p>Responde bien y desbloquea un mensaje secreto</p>
+    </div>
+    <div class="riddle">
+      <p class="riddle-question">¿Qué es lo que no se puede comprar, pero vale más que el oro, y lo tienes tú cada vez que me miras?</p>
+      <input type="text" id="riddleInput" placeholder="Escribe tu respuesta..." aria-label="Respuesta al acertijo">
+      <button class="btn" id="riddleBtn">Enviar respuesta 🔍</button>
+      <div class="riddle-answer hide" id="riddleAnswer">
+        <p>💖 La respuesta es: <b>tu sonrisa</b>.</p>
+        <p>Y es lo que más amo del mundo. Cuando sonrías, el universo entero se pone en orden.</p>
+        <p class="sig">Tu pequeña, que te conoce mejor que nadie 💌</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <p>© 2026 Hecho con 💖 por tu pequeña</p>
+  <button class="btn" id="kiss" aria-label="Reclamar beso virtual">Reclamar beso 💋</button>
+</footer>
+
+<button class="music" id="musicToggle" aria-label="Activar música" aria-pressed="false">🎵</button>
+<audio id="bgMusic" loop preload="none">
+  <source src="audio/romantic.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio.
+</audio>
+
+<div class="lock-modal" id="lockModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lock-title">
+  <div class="lock-modal__overlay" data-close-lock></div>
+  <div class="lock-modal__content">
+    <button class="lock-modal__close" data-close-lock aria-label="Cerrar modal">×</button>
+    <div class="lock-modal__icon" aria-hidden="true">🔒</div>
+    <h3 class="lock-modal__title" id="lock-title">¡Aún no! 💔</h3>
+    <p class="lock-modal__text">Esta sección está bloqueada hasta el</p>
+    <div class="lock-modal__date">
+      <b>31 de diciembre de 2026</b>
+      <span>a las 12:00 AM 🕛</span>
+    </div>
+    <p class="lock-modal__subtext">Ten paciencia, Chocomilk. Lo bueno se hace esperar. 💖</p>
+    <div class="lock-modal__countdown" id="lockCountdown" role="timer" aria-label="Tiempo restante">
+      <div><b id="ld" aria-label="Días restantes">0</b><small>Días</small></div>
+      <div><b id="lh" aria-label="Horas restantes">0</b><small>Horas</small></div>
+      <div><b id="lm" aria-label="Minutos restantes">0</b><small>Min</small></div>
+      <div><b id="ls" aria-label="Segundos restantes">0</b><small>Seg</small></div>
+    </div>
+    <button class="btn" data-close-lock aria-label="Entendido, cerrar modal">Entendido 💌</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  const CONFIG = {
+    NAME: 'Chocomilk',
+    SINCE: new Date(2024, 0, 1),
+    BDAY: new Date(2026, 11, 31, 0, 0, 0),
+    PREVIEW: location.hash === '#probar',
+    BLOB: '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'
+  };
+
+  const DATA = {
+    REASONS: [
+      ['😊','Tu sonrisa','Ilumina cualquier día gris, como faros en la noche.'],
+      ['💪','Tu fortaleza','Tienes la resistencia de un motor V8.'],
+      ['🎨','Tu creatividad','Haces bello todo lo que tocas.'],
+      ['🤗','Tus abrazos','Mi lugar seguro, como el mejor asiento deportivo.'],
+      ['🎵','Tu voz','Suena mejor que un Ferrari arrancando.'],
+      ['✨','Tu forma de ser','Eres un modelo edición limitada, único.'],
+      ['🧠','Tu inteligencia','Tu mente es como una ECU de F1.'],
+      ['👀','Tus ojos','Brillan más que unos faros LED.'],
+      ['🦋','Las mariposas','Me aceleras el corazón como en una recta.'],
+      ['🛡️','Tu protección','Eres mi airbag en cada curva de la vida.'],
+      ['😂','Tu humor','Tus chistes son el turbo de mi felicidad.'],
+      ['🌙','Las noches juntos','Como un viaje en carretera bajo las estrellas.'],
+      ['☕','Los detalles','Combustible premium que me mantiene activa.'],
+      ['🎯','Tu determinación','Como un piloto en la última vuelta.'],
+      ['🤝','Tu lealtad','Eres mi copiloto, siempre a mi lado.'],
+      ['🌻','Tu bondad','Un faro que ilumina a todos.'],
+      ['🎮','Tus pasiones','Como la velocidad máxima de un deportivo.'],
+      ['🧩','Encajamos','Somos motor y transmisión, perfectos juntos.'],
+      ['🚀','Mis metas','Eres el turbo que impulsa mis sueños.'],
+      ['🎁','Eres un regalo','Como hallar un clásico en perfecto estado.'],
+      ['🏠','Mi hogar','Contigo, cualquier lugar es mi garaje favorito.'],
+      ['🔮','Nuestro futuro','Una carretera infinita llena de aventuras.'],
+      ['👑','Eres mi rey','El trofeo más valioso de mi vida.'],
+      ['💖','Simplemente tú','Te amo como a un clásico: sin razón, solo pasión.'],
+      ['🍫','Tu dulzura','Eres mi Chocomilk, mi antojo favorito a cualquier hora.'],
+      ['🌅','Tus mañanas','Despertar pensando en ti es mi mejor rutina.'],
+      ['🤍','Tu paciencia','Me aguantas con amor, incluso cuando soy complicada.'],
+      ['🔥','Tu pasión','Cuando haces algo que amas, me enamoras más.'],
+      ['💋','Tus besos','Tienen el poder de apagar el mundo entero.'],
+      ['🌍','Tu mundo','Me encanta lo que sueñas y lo que construyes.'],
+      ['🎧','Tu música','Todo suena mejor cuando estás cerca.'],
+      ['🧸','Tu ternura','Escondes un corazón enorme y me lo regalas.'],
+      ['🚘','Tus viajes conmigo','Cada ruta contigo es mi favorita.'],
+      ['🌟','Tu luz','Haces brillar a todos, y a mí más que a nadie.'],
+      ['🤲','Tus manos','Encajan con las mías como si las hubieran hecho para eso.'],
+      ['⏳','Tu tiempo','Me lo regalas y es el mejor regalo que tengo.']
+    ],
+    CARS: [
+      {icon:'🏎️', img:'img/carros/corvette-c7.webp', name:'Corvette C7',
+       letter:'Mi amor, el Corvette C7 pasa de 0 a 100 en segundos, pero tú me aceleras el corazón con entrar a la habitación. Me encanta verte manejar con esa seguridad, con una mano en el volante y la otra buscando la mía. Llévame lejos y no me devuelvas nunca. Soy toda tuya, en cada curva y en cada recta. 💖'},
+      {icon:'🚗', img:'img/carros/nissan-370z.webp', name:'Nissan 370Z',
+       letter:'Chocomilk, el 370Z es pura adrenalina, y así me haces sentir cuando me abrazas por la cintura. Quiero perderme contigo en una carretera vacía de noche, con las ventanas abajo y tus besos de copiloto. Eres mi mejor mala decisión y la repetiría mil veces. 🏎️💨'},
+      {icon:'🐎', img:'img/carros/mustang-s550.webp', name:'Mustang S550',
+       letter:'Tu voz me hace vibrar como el rugido de un Mustang S550 al arrancar. Tienes unas manos que me desarman y una mirada que me deja sin defensas. Ven aquí, bésame despacio y recuérdame por qué soy tuya. Mi corazón es tu garaje y tú tienes las llaves. 🐎💖'},
+      {icon:'🌀', img:'img/carros/mazda-rx7.webp', name:'Mazda RX-7',
+       letter:'El RX-7 es único, un motor que ningún otro se atreve a imitar, como tú en mi vida. Nadie me besa como tú, nadie me abraza como tú, nadie me hace temblar como tú. Eres mi obsesión más bonita y no pienso curarme de ti. 🌀💖'},
+      {icon:'🔥', img:'img/carros/mustang-5-0.webp', name:'Mustang Ford 5.0',
+       letter:'El Mustang 5.0 deja el asfalto en llamas, y tú dejas mi piel igual cuando me tocas. Quiero tus labios, tus brazos y tus noches enteras, sin prisa y sin relojes. Eres mi fuego favorito y quiero arder en ti toda la vida. 🔥💖'},
+      {icon:'🏁', img:'img/carros/mustang-gt350.webp', name:'GT350 Mustang',
+       letter:'El GT350 nació para llevar todo al límite, y contigo quiero vivir así: sin miedo y sin freno. Me vuelves intrépida, atrevida y tuya. Cada beso contigo es una vuelta rápida que no quiero que termine. 🏁💖'},
+      {icon:'😈', img:'img/carros/charger-hellcat.webp', name:'Charger SRT Hellcat Redeye',
+       letter:'El Hellcat tiene 797 caballos, pero tú tienes poder sobre cada latido mío. Eres mi demonio favorito, el que me tienta y me hace pedirte otro beso, y otro más. Si el infierno es estar así de enamorada de ti, quémame despacio. 😈💖'},
+      {icon:'🎯', img:'img/carros/bmw-m4.webp', name:'BMW M4 G80',
+       letter:'El BMW M4 es perfecto en cada curva, y tú en cada detalle que me enamora: tu cuello, tu risa, tu mirada cuando crees que no te veo. Quiero ser tu lugar favorito y tu antojo de todas las noches. Eres mío y yo soy tuya, así de simple. 🎯💖'},
+      {icon:'🛣️', img:'img/carros/bmw-m3.webp', name:'BMW M3 G80',
+       letter:'El BMW M3 es mi futuro contigo: elegante, poderoso y con muchísimo camino por delante. Quiero despertar a tu lado cada mañana y dormirme en tu pecho cada noche. Eres mi destino final, mi hogar y mi para siempre. Te amo con locura y con el alma entera. 🛣️💖'}
+    ],
+    SONGS: [
+      ['Perfect','Ed Sheeran','Porque eres perfecto para mí.'],
+      ['A Thousand Years','Christina Perri','Te amaría mil años más.'],
+      ['Solamente Tú','Pablo Alborán','Solo tú haces girar mi mundo.'],
+      ['Contigo','Alejandro Sanz','Quiero estar contigo en cada momento.'],
+      ['Hasta el Amanecer','Nicky Jam','Mis noches favoritas son contigo.'],
+      ['Te Regalo','Carlos Rivera','Te regalo mi corazón entero.']
+    ],
+    PROMISES: [
+      ['🤞','Prometo escucharte siempre, como un buen copiloto.'],
+      ['🛡️','Prometo ser tu refugio cuando llegue la tormenta.'],
+      ['😂','Prometo hacerte reír hasta que te duela el estómago.'],
+      ['🌱','Prometo crecer contigo, como un auto que evoluciona.'],
+      ['🤝','Prometo tomar tu mano en cada curva peligrosa.'],
+      ['👑','Prometo recordarte lo increíble que eres, mi piloto #1.'],
+      ['💖','Prometo amarte con todo mi corazón, un motor sin límite.'],
+      ['💌','Prometo escribirte cartas aunque pasen los años.'],
+      ['🌹','Prometo darte flores, detalles y mil sorpresas.'],
+      ['🌙','Prometo desearte buenas noches con el corazón.'],
+      ['🏡','Prometo construir un hogar contigo, ladrillo a ladrillo.'],
+      ['♾️','Prometo elegirte hoy, mañana y todos los días.']
+    ],
+    QUIZ: [
+      ['¿Qué es lo que más te gusta de tu pequeña?',['Todo, absolutamente todo',10],['Su sonrisa y forma de ser',8],['Que aguanta mis chistes',5],['Que es el amor de mi vida',10]],
+      ['¿Cuánto me extrañas cuando no estamos juntos?',['Cada segundo que pasa',10],['Demasiado, es físico',8],['Un poquito, se pasa',5],['Mi alma te busca',10]],
+      ['¿Qué harías si te doy un beso sorpresa?',['Devolverlo con el doble',10],['Sonreír y abrazarte',8],['Me sorprendería',5],['Pedir otro, y otro…',10]],
+      ['¿Cómo defines nuestro amor en una palabra?',['Incondicional',10],['Eterno',10],['Mágico',8],['Bonito',5]],
+      ['¿Listo para muchos años más juntos?',['Toda la vida y más',10],['Por supuesto, mi pequeña',10],['Claro que sí',8],['Envejecer contigo',10]],
+      ['¿Cuál es nuestro plan perfecto?',['Un viaje en carro con música',10],['Una noche de películas y besos',10],['Cenar juntos',8],['Dormir abrazados',10]],
+      ['¿Qué haces primero al verme?',['Abrazarte fuerte',10],['Besarte',10],['Sonreír como bobo',8],['Mirarte en silencio',8]],
+      ['¿Cuánto durará nuestro amor?',['Para siempre',10],['Toda la vida',10],['Hasta el infinito',10],['Un poquito',5]]
+    ],
+    HISTORIA: [
+      ['👀','El primer día','Te vi y algo en mí supo que eras importante.'],
+      ['💬','Nuestra primera conversación','Hablamos tanto que el tiempo desapareció.'],
+      ['☕','Nuestra primera cita','Los nervios, las risas y tu mirada. Todo salió perfecto.'],
+      ['💋','Nuestro primer beso','Me quedé sin palabras y con el corazón a mil.'],
+      ['💑','Cuando fuimos oficiales','El mejor sí de mi vida.'],
+      ['🏎️','Nuestro primer paseo en carro','Tu mano en el volante y mi corazón en tu mano.'],
+      ['🌅','Los días normales a tu lado','Resultaron ser los más bonitos.'],
+      ['🎂','Hoy, tu cumpleaños','Otro año para amarte más.']
+    ],
+    WHEN: [
+      ['😔','estés triste','Respira. Eres más fuerte de lo que crees y estoy contigo, aunque no me veas. Si quieres llorar, hazlo. Si quieres un abrazo, búscame. Te amo.'],
+      ['😴','no puedas dormir','Cierra los ojos y siente mi abrazo. Estoy pensando en ti ahora mismo. Descansa, mi amor.'],
+      ['😂','necesites reír','Acuérdate de aquella vez que nos reímos sin parar. Esa risa es tuya y mía. Sonríe, que te veo feliz hasta desde lejos.'],
+      ['💪','dudes de ti','Eres capaz de todo lo que te propongas. Lo sé porque te veo cada día. Confío en ti con los ojos cerrados.'],
+      ['🥰','me extrañes','Yo también te extraño. Escríbeme, llámame, búscame. Cada minuto lejos me cuesta, pero cada reencuentro lo vale todo.'],
+      ['😤','estés enojado','Respira hondo. Lo que sea, lo resolvemos juntos y con un beso de por medio.'],
+      ['🎉','logres algo','Sabía que lo lograrías. Estoy tan orgullosa de ti que no me cabe en el pecho.'],
+      ['💖','quieras sentirte amado','Eres amado hoy y todos los días, con tus manías y tu forma de ser. Te elijo siempre.']
+    ],
+    BUCKET: [
+      'Viajar en carro sin rumbo con nuestra música',
+      'Ver el atardecer abrazados',
+      'Ir a un autódromo y sentir la velocidad juntos',
+      'Cocinar una cena especial los dos',
+      'Hacer una noche de películas con mantas',
+      'Escribirnos cartas para abrirlas en un año',
+      'Bailar en la sala sin música',
+      'Conocer una playa nueva',
+      'Tomarnos mil fotos juntos',
+      'Despertar un domingo sin alarma a tu lado',
+      'Celebrar muchos cumpleaños más',
+      'Construir nuestro hogar'
+    ],
+    PHRASES: [
+      'Eres mi lugar favorito en todo el mundo.',
+      'Contigo aprendí que el amor se siente en lo simple.',
+      'Si volviera a nacer, te buscaría en cada vida.',
+      'Tu abrazo es mi casa.',
+      'Me enamoro de ti cada mañana, otra vez.',
+      'No eres mi todo, eres mi mejor parte.',
+      'Cada latido mío tiene tu nombre.',
+      'Contigo hasta el silencio es bonito.',
+      'Eres la razón de mi sonrisa de hoy.',
+      'Quiero todos mis mañanas contigo.',
+      'Tus besos son mi idioma favorito.',
+      'Eres lo mejor que me pasó sin buscarlo.',
+      'Mi corazón te eligió y mi mente lo aplaude.',
+      'Donde estés tú, ahí estoy en casa.'
+    ],
+    GALLERY: [
+      {icon:'📸', title:'Nuestro primer viaje', desc:'El día que descubrimos que el mundo era más bonito juntos.'},
+      {icon:'🌅', title:'Atardecer en la playa', desc:'Tu mano en la mía, el sol cayendo y el tiempo detenido.'},
+      {icon:'🎄', title:'Primera Navidad', desc:'Las risas, los regalos y tu cara de sorpresa.'},
+      {icon:'🍕', title:'Noche de pizza', desc:'Sin prisa, sin filtros, solo tú y yo.'},
+      {icon:'🎢', title:'Aventura en el parque', desc:'Gritamos en cada vuelta, pero de felicidad.'},
+      {icon:'🌧️', title:'Bailando bajo la lluvia', desc:'No importaba mojarnos, solo importaba estar contigo.'},
+      {icon:'☕', title:'Café de madrugada', desc:'Las conversaciones más profundas entre sorbo y sorbo.'},
+      {icon:'🏎️', title:'Nuestro primer paseo', desc:'Tú al volante, yo mirándote enamorada.'}
+    ],
+    CAPSULE: [
+      {icon:'💌', title:'Carta para el futuro', desc:'Cuando cumplamos 10 años juntos, abriremos esta carta y recordaremos cómo empezó todo.'},
+      {icon:'📅', title:'Cita a ciegas 2027', desc:'Un plan secreto que solo revelaremos el próximo año.'},
+      {icon:'🎁', title:'Regalo sorpresa', desc:'Algo especial que guardo para un momento muy importante.'},
+      {icon:'🌍', title:'Viaje soñado', desc:'El destino que prometimos conocer juntos algún día.'}
+    ],
+    NUMBERS: [
+      ['💋','Besos','infinitos'],
+      ['🫂','Abrazos','sin contar'],
+      ['📱','Mensajes','cada día'],
+      ['🎵','Canciones','juntos'],
+      ['🌙','Noches','sin dormir'],
+      ['🍫','Chocomilk','compartidos']
+    ],
+    HONEYMOON: [
+      ['🇮🇹','Roma','Quiero lanzar una moneda contigo en la Fontana de Trevi y que las dos seamos tú y yo.'],
+      ['🇫🇷','París','Un café, un croissant, y tu mano en la mía caminando por el Sena.'],
+      ['🇯🇵','Kioto','Los cerezos en flor y tú sonriendo debajo de uno.'],
+      ['🇬🇷','Santorini','Amanecer en el mar Egeo, descalzos, con los pies en el agua.'],
+      ['🇲🇽','Oaxaca','Comer mole, bailar mariachi y perder el rumbo juntos.'],
+      ['🇪🇨','Galápagos','Porque Ecuador también tiene paraíso y quiero verlo contigo.']
+    ],
+    QUESTIONS: [
+      '¿A quién invitarías a cenar si pudieras elegir a cualquier persona del mundo?',
+      '¿Te gustaría ser famoso?',
+      '¿Antes de llamar a alguien, ensayas lo que vas a decir?',
+      '¿Qué significa "amigo" para ti?',
+      '¿Cuál es tu recuerdo más valioso?',
+      '¿Cuál es tu recuerdo más terrible?',
+      '¿Si supieras que vas a morir en un año, cambiarías algo de tu vida actual?',
+      '¿Qué papel juegan el amor y el afecto en tu vida?',
+      '¿Qué es lo que más te gusta de tu pareja?',
+      '¿Cuéntame un momento íntimo de tu vida.',
+      '¿Si fueras a morir esta noche sin poder hablar con nadie, qué te arrepentirías de no haber dicho a alguien?',
+      '¿Qué es lo que compartes en una amistad?',
+      '¿Qué es lo que más valoras en una amistad?',
+      '¿Cuándo lloraste por última vez frente a alguien?',
+      '¿Cuándo lloraste por última vez a solas?',
+      '¿Cuéntame algo que ya te gusta mucho de tu pareja.',
+      '¿Hay algo que has soñado hacer durante mucho tiempo? ¿Por qué no lo has hecho?',
+      '¿Cuál es el mayor logro de tu vida?',
+      '¿Si mañana te despertaras con una habilidad o cualidad nueva, cuál sería?',
+      '¿Qué es lo que más te gusta de tu pareja?',
+      '¿Qué papel juegan el amor y el afecto en tu vida?',
+      '¿Cuéntame algo que jamás le has contado a nadie.',
+      '¿Qué te gustaría saber de tu pareja?',
+      '¿Qué es lo que más valoras en una amistad?',
+      '¿Cuándo lloraste por última vez?',
+      '¿Cuéntame algo que ya te gusta mucho de tu pareja.',
+      '¿Hay algo que has soñado hacer durante mucho tiempo?',
+      '¿Cuál es el mayor logro de tu vida?',
+      '¿Qué es lo que más valoras en una amistad?',
+      '¿Si mañana te despertaras con una habilidad nueva, cuál sería?',
+      '¿Qué es lo que más te gusta de tu pareja?',
+      '¿Qué papel juegan el amor y el afecto en tu vida?',
+      '¿Qué es lo que más te gusta de tu pareja?',
+      '¿Qué es lo que más valoras en una amistad?',
+      '¿Si mañana te despertaras con una habilidad nueva, cuál sería?',
+      '¿Qué es lo que más te gusta de tu pareja?'
+    ]
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const two = (n) => String(n).padStart(2, '0');
+  const card = (ic, t, p) => `<div class="card" role="listitem"><div class="ic">${ic}</div><h3>${t}</h3><p>${p}</p></div>`;
+
+  let toastTimer;
+  function toast(msg) {
+    const el = $('toast');
+    el.textContent = msg;
+    el.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('on'), 2600);
+  }
+
+  function render() {
+    $('reasons').innerHTML = DATA.REASONS.map(r => card(r[0], r[1], r[2])).join('');
+    $('songs').innerHTML = DATA.SONGS.map(s => card('🎵', s[0], s[1] + ' — ' + s[2])).join('');
+    $('prom').innerHTML = DATA.PROMISES.map(p => `<div class="item" role="listitem"><span>${p[0]}</span><p>${p[1]}</p></div>`).join('');
+
+    $('cars').innerHTML = DATA.CARS.map((c, i) => 
+      `<button class="card" data-i="${i}" role="listitem">` +
+      `<div class="carro-img"><img src="${c.img}" alt="${c.name}" loading="lazy" ` +
+      `onerror="this.parentNode.innerHTML='<span class=ic>${c.icon}</span>'"></div>` +
+      `<h3>${c.name}</h3><p>Leer carta 💌</p></button>`
+    ).join('');
+
+    $('tl').innerHTML = DATA.HISTORIA.map(e => 
+      `<div class="ev" role="listitem"><h3>${e[0]} ${e[1]}</h3><p>${e[2]}</p></div>`
+    ).join('');
+
+    $('when').innerHTML = DATA.WHEN.map((w, i) => 
+      `<button class="card" data-w="${i}" role="listitem"><div class="ic">${w[0]}</div><h3>Cuando ${w[1]}</h3><p>Abrir 💌</p></button>`
+    ).join('');
+
+    $('todo').innerHTML = DATA.BUCKET.map((b, i) => 
+      `<button data-b="${i}" role="listitem" aria-label="Marcar: ${b}">⬜ ${b}</button>`
+    ).join('');
+
+    $('gallery').innerHTML = DATA.GALLERY.map(g => 
+      `<div class="gallery-item" role="listitem">` +
+      `<div class="gallery-icon">${g.icon}</div><h3>${g.title}</h3><p>${g.desc}</p></div>`
+    ).join('');
+
+    $('capsule').innerHTML = DATA.CAPSULE.map(c => 
+      `<div class="capsule-item" role="listitem">` +
+      `<div class="capsule-icon">${c.icon}</div><h3>${c.title}</h3><p>${c.desc}</p></div>`
+    ).join('');
+
+    $('numbers').innerHTML = DATA.NUMBERS.map(n =>
+      `<div class="num-card"><span class="num-ic">${n[0]}</span><b>${n[1]}</b><small>${n[2]}</small></div>`
+    ).join('');
+
+    $('honeymoon').innerHTML = DATA.HONEYMOON.map(h =>
+      `<div class="card" role="listitem"><div class="ic">${h[0]}</div><h3>${h[1]}</h3><p>${h[2]}</p></div>`
+    ).join('');
+  }
+
+  function setupEvents() {
+    $('cars').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-i]');
+      if (!b) return;
+      const c = DATA.CARS[b.dataset.i];
+      $('dt').textContent = c.name;
+      $('dp').textContent = c.letter;
+      $('di').innerHTML = `<img src="${c.img}" alt="${c.name}" onerror="this.outerHTML='<span class=ic>${c.icon}</span>'">`;
+      $('dlg').showModal();
+    });
+    $('dx').onclick = () => $('dlg').close();
+
+    $('when').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-w]');
+      if (!b) return;
+      const w = DATA.WHEN[b.dataset.w];
+      $('dt').textContent = 'Ábrelo cuando ' + w[1];
+      $('dp').textContent = w[2];
+      $('di').textContent = w[0];
+      $('dlg').showModal();
+    });
+
+    $('todo').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-b]');
+      if (!b) return;
+      const done = b.classList.toggle('done');
+      b.textContent = (done ? '✅ ' : '⬜ ') + DATA.BUCKET[b.dataset.b];
+      b.setAttribute('aria-label', (done ? 'Completado: ' : 'Pendiente: ') + DATA.BUCKET[b.dataset.b]);
+      if (done) confetti(30);
+    });
+
+    document.querySelectorAll('[data-close-lock]').forEach(btn => 
+      btn.addEventListener('click', closeLockModal)
+    );
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && $('lockModal').classList.contains('active')) closeLockModal();
+    });
+
+    $('sorpresa').addEventListener('click', (e) => {
+      if (!e.target.closest('#gift')) openLockModal();
+    });
+    $('mensaje').addEventListener('click', openLockModal);
+
+    $('qo').addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.id === 'qr') { quizState.qi = 0; quizState.score = 0; quiz(); return; }
+      quizState.score += +b.dataset.v;
+      quizState.qi++;
+      if (quizState.qi < DATA.QUIZ.length) { quiz(); return; }
+      $('qb').style.width = '100%';
+      const pct = Math.round(quizState.score / (DATA.QUIZ.length * 10) * 100);
+      $('qq').textContent = 'Resultado: ' + pct + '% de amor 💖';
+      $('qo').innerHTML = '<button id="qr">Repetir test</button>';
+      confetti(60);
+    });
+
+    $('gift').onclick = () => {
+      if (!unlocked()) { openLockModal(); return; }
+      if (!revealed) return;
+      $('gift').classList.add('hide');
+      $('coupons').classList.remove('hide');
+      confetti(100);
+    };
+
+    $('ph').onclick = () => {
+      let i;
+      do { i = Math.floor(Math.random() * DATA.PHRASES.length); } while (i === phraseState.last);
+      phraseState.last = i;
+      $('phr').textContent = DATA.PHRASES[i];
+      confetti(20);
+    };
+
+    const no = $('no');
+    function run() {
+      const w = Math.min(innerWidth - 80, 260);
+      const x = (Math.random() - 0.5) * w;
+      const y = (Math.random() - 0.5) * 120;
+      no.style.transform = `translate(${x}px,${y}px)`;
+    }
+    no.addEventListener('pointerenter', run);
+    no.addEventListener('click', (e) => { e.preventDefault(); run(); });
+    $('yes').onclick = () => {
+      $('gq').classList.add('hide');
+      $('gok').classList.remove('hide');
+      confetti(120);
+    };
+
+    $('kiss').onclick = () => {
+      toast('💋 Beso virtual enviado a ' + CONFIG.NAME + '. Te amo.');
+      confetti(40);
+    };
+
+    const musicBtn = $('musicToggle');
+    const audio = $('bgMusic');
+    if (musicBtn && audio) {
+      musicBtn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play().catch(() => {});
+          musicBtn.classList.add('playing');
+          musicBtn.setAttribute('aria-pressed', 'true');
+        } else {
+          audio.pause();
+          musicBtn.classList.remove('playing');
+          musicBtn.setAttribute('aria-pressed', 'false');
+        }
+      });
+    }
+
+    // Ruleta
+    let wheelAngle = 0;
+    $('spin').onclick = () => {
+      const spins = 4 + Math.floor(Math.random() * 3);
+      const extra = Math.floor(Math.random() * 360);
+      wheelAngle += spins * 360 + extra;
+      const wheel = $('wheel');
+      wheel.style.transition = 'transform 4s cubic-bezier(0.17, 0.67, 0.12, 0.99)';
+      wheel.style.transform = `rotate(${wheelAngle}deg)`;
+      const segments = ['Un beso 💋','Un abrazo 🫂','Una canción 🎵','Un piropo 💌','Una flor 🌹','Un baile 💞','Un antojo 🍫','Una noche 🌙'];
+      setTimeout(() => {
+        const idx = Math.floor(((360 - (wheelAngle % 360)) / 45) % 8);
+        $('wheelResult').textContent = 'Te toca: ' + segments[idx] + ' — ve a cumplirlo 💖';
+        confetti(40);
+      }, 4000);
+    };
+
+    // Deseos
+    function loadWishes() {
+      const list = JSON.parse(localStorage.getItem('wishes') || '[]');
+      $('wishes').innerHTML = list.length
+        ? list.map(w => `<div class="wish">⭐ ${w}</div>`).join('')
+        : '<p class="wish-empty">Aún no hay deseos. Sé el primero 💫</p>';
+    }
+    $('wishBtn').onclick = () => {
+      const v = $('wishInput').value.trim();
+      if (!v) { toast('Escribe algo primero 💫'); return; }
+      const list = JSON.parse(localStorage.getItem('wishes') || '[]');
+      list.unshift(v);
+      localStorage.setItem('wishes', JSON.stringify(list.slice(0, 12)));
+      $('wishInput').value = '';
+      loadWishes();
+      toast('Deseo guardado ⭐');
+      confetti(30);
+    };
+    loadWishes();
+
+    // 36 preguntas
+    let qIdx = 0;
+    $('qBtn').onclick = () => {
+      $('qNum').textContent = 'Pregunta ' + (qIdx + 1) + ' de 36';
+      $('qText').textContent = DATA.QUESTIONS[qIdx];
+      qIdx = (qIdx + 1) % DATA.QUESTIONS.length;
+    };
+
+    // Acertijo
+    $('riddleBtn').onclick = () => {
+      const r = $('riddleInput').value.toLowerCase().trim();
+      if (r.includes('sonrisa') || r.includes('sonreír') || r.includes('smile')) {
+        $('riddleAnswer').classList.remove('hide');
+        toast('¡Correcto! 💖');
+        confetti(80);
+      } else {
+        toast('Casi... piensa en lo que me enamora 😊');
+      }
+    };
+  }
+
+  let celebrated = false;
+  function tick() {
+    const now = Date.now();
+    const left = CONFIG.BDAY.getTime() - now;
+    
+    if (unlocked()) {
+      reveal();
+      $('cd').classList.add('hide');
+      document.body.classList.add('bday');
+      $('tag').textContent = 'Hoy es tu día';
+      $('ttl').textContent = '¡Feliz cumpleaños, ' + CONFIG.NAME + '!';
+      $('sub').textContent = 'Todo esto es para ti. Ábrelo con calma, tu pequeña lo hizo con amor.';
+      $('msg').classList.remove('locked');
+      $('gp').textContent = 'Toca el regalo para abrirlo 🎁';
+      document.querySelectorAll('.locked-section').forEach(s => s.classList.remove('locked-section'));
+      if (!celebrated) { celebrated = true; confetti(160); }
+    } else {
+      const s = Math.floor(left / 1000);
+      $('d').textContent = Math.floor(s / 86400);
+      $('h').textContent = two(Math.floor(s % 86400 / 3600));
+      $('m').textContent = two(Math.floor(s % 3600 / 60));
+      $('s').textContent = two(s % 60);
+    }
+    
+    const t = Math.floor((now - CONFIG.SINCE.getTime()) / 1000);
+    $('love').textContent = 'Celebrando juntos: ' + Math.floor(t / 31536000) + ' años, ' +
+      Math.floor(t % 31536000 / 86400) + ' días, ' + two(Math.floor(t % 86400 / 3600)) + ':' +
+      two(Math.floor(t % 3600 / 60)) + ':' + two(t % 60);
+
+    if ($('lockModal').classList.contains('active')) updateLockCountdown();
+  }
+
+  function openLockModal() {
+    if (unlocked()) return;
+    $('lockModal').classList.add('active');
+    $('lockModal').setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    updateLockCountdown();
+  }
+
+  function closeLockModal() {
+    $('lockModal').classList.remove('active');
+    $('lockModal').setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  function updateLockCountdown() {
+    const left = CONFIG.BDAY.getTime() - Date.now();
+    if (left <= 0) {
+      ['ld', 'lh', 'lm', 'ls'].forEach(id => $(id).textContent = '0');
+      return;
+    }
+    const s = Math.floor(left / 1000);
+    $('ld').textContent = Math.floor(s / 86400);
+    $('lh').textContent = two(Math.floor(s % 86400 / 3600));
+    $('lm').textContent = two(Math.floor(s % 3600 / 60));
+    $('ls').textContent = two(s % 60);
+  }
+
+  function unlocked() { return CONFIG.PREVIEW || Date.now() >= CONFIG.BDAY.getTime(); }
+
+  let revealed = false, revealing = false;
+  function b64(s) { return Uint8Array.from(atob(s), c => c.charCodeAt(0)); }
+  async function reveal() {
+    if (revealed || revealing) return;
+    revealing = true;
+    try {
+      const raw = b64(CONFIG.BLOB);
+      const salt = raw.slice(0, 16);
+      const iv = raw.slice(16, 28);
+      const data = raw.slice(28);
+      const km = await crypto.subtle.importKey('raw', new TextEncoder().encode('2026-12-31'), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 100000, hash: 'SHA-256' }, km, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      const buf = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, data);
+      const o = JSON.parse(new TextDecoder().decode(buf));
+      $('msgin').innerHTML = o.msg;
+      $('coupons').innerHTML = o.coupons.map(c => card(c[0], 'Vale por ' + c[1], c[2])).join('');
+      revealed = true;
+    } catch (err) {
+      console.error('Error al descifrar:', err);
+      revealing = false;
+    }
+  }
+
+  const quizState = { qi: 0, score: 0 };
+  function quiz() {
+    const q = DATA.QUIZ[quizState.qi];
+    $('qb').style.width = (quizState.qi / DATA.QUIZ.length * 100) + '%';
+    $('qq').textContent = q[0];
+    $('qo').innerHTML = q.slice(1).map(o => `<button data-v="${o[1]}">${o[0]}</button>`).join('');
+  }
+
+  const phraseState = { last: -1 };
+
+  const cv = $('cv');
+  const cx = cv.getContext('2d');
+  const ps = [];
+  let running = false;
+  function size() { cv.width = innerWidth; cv.height = innerHeight; }
+  size();
+  addEventListener('resize', size);
+  function confetti(n) {
+    const cols = ['#991930', '#c42a47', '#dae0ec', '#fff', '#ff6b86'];
+    for (let i = 0; i < n; i++) {
+      ps.push({
+        x: innerWidth / 2, y: innerHeight / 3,
+        vx: (Math.random() - 0.5) * 14, vy: Math.random() * -12 - 2,
+        r: Math.random() * 5 + 3, c: cols[i % cols.length], l: 120 + Math.random() * 60
+      });
+    }
+    if (!running) { running = true; loop(); }
+  }
+  function loop() {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    ps.filter(p => p.l > 0).forEach(p => {
+      p.x += p.vx; p.y += p.vy; p.vy += 0.25; p.l--;
+      cx.fillStyle = p.c;
+      cx.fillRect(p.x, p.y, p.r, p.r * 1.6);
+    });
+    if (ps.length) requestAnimationFrame(loop); else running = false;
+  }
+
+  setInterval(() => {
+    const h = document.createElement('div');
+    h.className = 'fall';
+    h.textContent = ['💖', '💗', '🌹'][Math.floor(Math.random() * 3)];
+    h.style.left = Math.random() * 100 + 'vw';
+    h.style.fontSize = (14 + Math.random() * 16) + 'px';
+    h.style.animationDuration = (6 + Math.random() * 5) + 's';
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 11000);
+  }, 1400);
+
+  render();
+  setupEvents();
+  quiz();
+  tick();
+  setInterval(tick, 1000);
+
+  console.log('✅ Todo inicializado correctamente');
+})();
+</script>
+
+</body>
+</html>

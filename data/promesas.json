@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "icon": "🤞",
+        "text": "Prometo escucharte siempre, incluso cuando no sepas cómo explicarte.",
+        "metaphor": "Como un buen copiloto, siempre atenta a tus señales."
+    },
+    {
+        "id": 2,
+        "icon": "🛡️",
+        "text": "Prometo ser tu refugio cuando el mundo sea demasiado ruidoso.",
+        "metaphor": "Seré tu garaje seguro cuando la tormenta llegue."
+    },
+    {
+        "id": 3,
+        "icon": "😂",
+        "text": "Prometo hacerte reír hasta que te duela el estómago.",
+        "metaphor": "Mis chistes serán el turbo de tu felicidad."
+    },
+    {
+        "id": 4,
+        "icon": "🌱",
+        "text": "Prometo crecer contigo y no tener miedo a los cambios.",
+        "metaphor": "Como un auto que evoluciona, crecemos juntos."
+    },
+    {
+        "id": 5,
+        "icon": "🤝",
+        "text": "Prometo tomar tu mano en los momentos difíciles y no soltarla.",
+        "metaphor": "En cada curva peligrosa, mi mano estará en la tuya."
+    },
+    {
+        "id": 6,
+        "icon": "👑",
+        "text": "Prometo recordarte cada día lo increíble y especial que eres.",
+        "metaphor": "Eres el trofeo más valioso de mi vida."
+    },
+    {
+        "id": 7,
+        "icon": "💖",
+        "text": "Prometo amarte con todo mi corazón, hoy y todos los días de mi vida.",
+        "metaphor": "Mi amor por ti es como un motor que nunca se detiene."
+    },
+    {
+        "id": 8,
+        "icon": "🍕",
+        "text": "Prometo compartir mi comida contigo (aunque a veces me cueste).",
+        "metaphor": "Compartir contigo es como compartir el volante."
+    },
+    {
+        "id": 9,
+        "icon": "🌙",
+        "text": "Prometo ser tu último pensamiento antes de dormir y el primero al despertar.",
+        "metaphor": "Eres mi ruta favorita, la que recorro cada día."
+    }
+]

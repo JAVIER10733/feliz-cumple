@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Déjame un mensaje, Chocomilk 💖🏎️">
+    <meta name="theme-color" content="#390007">
+    <title>Escríbeme 💌🏎️ | Para Chocomilk</title>
+    
+    <link rel="icon" type="image/svg+xml" href="../img/icons/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body class="theme-romantic">
+
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="../index.html" class="header__logo">
+                <img src="../img/icons/logo.svg" alt="Logo" width="40" height="40">
+                <div class="header__brand">
+                    <h1 class="header__title">Para Chocomilk 💖</h1>
+                    <span class="header__subtitle">◆ De tu pequeña ◆</span>
+                </div>
+            </a>
+            <nav class="nav" aria-label="Navegación principal">
+                <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav__list" id="navList">
+                    <li><a href="../index.html" class="nav__link">Inicio</a></li>
+                    <li><a href="tipos.html" class="nav__link">Tipos</a></li>
+                    <li><a href="recetas.html" class="nav__link">Recetas</a></li>
+                    <li><a href="contacto.html" class="nav__link active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO DE PÁGINA -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero__content">
+                <span class="eyebrow">🏎️ Quiero escucharte, mi amor</span>
+                <h2 class="page-hero__title">Escríbeme, Mi Amor</h2>
+                <p class="page-hero__description">
+                    Déjame un mensaje, un pensamiento, o simplemente un "te amo". 
+                    Estoy aquí, esperándote como un carro en la línea de salida. 💖
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="contact-section section">
+        <div class="container">
+            <div class="contact-layout">
+                
+                <!-- Info de contacto -->
+                <aside class="contact-info">
+                    <h3>Siempre disponible para ti 💖🏎️</h3>
+                    <ul class="contact-info__list">
+                        <li>
+                            <span class="contact-info__icon">💌</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>chocomilk@amor.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-info__icon">📱</span>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <p>Siempre activo para ti</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-info__icon">📍</span>
+                            <div>
+                                <strong>Ubicación</strong>
+                                <p>En tu corazón 💖</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-info__icon">⏰</span>
+                            <div>
+                                <strong>Horario</strong>
+                                <p>24/7, todos los días</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-info__icon">🏎️</span>
+                            <div>
+                                <strong>Velocidad de respuesta</strong>
+                                <p>Más rápido que un Ferrari 💨</p>
+                            </div>
+                        </li>
+                    </ul>
+                </aside>
+
+                <!-- Formulario -->
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="nombre">Tu nombre (o apodo cariñoso)</label>
+                        <input type="text" id="nombre" name="nombre" required minlength="2" placeholder="Chocomilk 💖">
+                        <span class="form-error" data-error="nombre"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Tu email (opcional)</label>
+                        <input type="email" id="email" name="email" placeholder="amor@corazon.com">
+                        <span class="form-error" data-error="email"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="asunto">¿De qué quieres hablarme?</label>
+                        <select id="asunto" name="asunto" required>
+                            <option value="">Elige una opción...</option>
+                            <option value="te-amo">Decirte que te amo 💖</option>
+                            <option value="recuerdo">Contar un recuerdo bonito</option>
+                            <option value="sueno">Compartir un sueño juntos</option>
+                            <option value="agradecimiento">Agradecerte algo</option>
+                            <option value="aventura">Planear nuestra próxima aventura 🏎️</option>
+                            <option value="otro">Otra cosa del corazón</option>
+                        </select>
+                        <span class="form-error" data-error="asunto"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Tu mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" required minlength="10" placeholder="Escribe desde el corazón... como si fuera el motor de tu amor 🏎️💖"></textarea>
+                        <span class="form-error" data-error="mensaje"></span>
+                        <span class="form-counter"><span id="charCount">0</span>/500</span>
+                    </div>
+
+                    <div class="form-group form-group--checkbox">
+                        <label>
+                            <input type="checkbox" id="promesa" name="promesa" required>
+                            <span>Prometo que este mensaje sale del corazón 💖🏎️</span>
+                        </label>
+                        <span class="form-error" data-error="promesa"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--large btn--full">
+                        <span>Enviar mensaje 💌🏎️</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <img src="../img/icons/logo.svg" alt="Logo" width="50" height="50">
+                    <div class="footer__info">
+                        <h3 class="footer__title">Para Ti, Mi Amor 💖</h3>
+                        <p class="footer__description">Un pedacito de mi corazón en forma de página web.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Hecho con 💖 por tu pequeña</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast de confirmación -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    </button>
+
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+/* ═══════════════════════════════════════════════════════
+   CARTA SECTION
+   ═══════════════════════════════════════════════════════ */
+
+.letter-card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--color-white);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--color-gray-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.letter-card__glow {
+  position: absolute;
+  top: -50%;
+  right: -30%;
+  width: 80%;
+  height: 80%;
+  background: radial-gradient(
+    circle,
+    rgba(153, 25, 48, 0.12) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.letter-card__decoration {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  font-size: 1.75rem;
+  margin-bottom: var(--space-lg);
+  position: relative;
+  z-index: 1;
+}
+
+.letter-card__title {
+  font-family: var(--font-script);
+  font-size: 2rem;
+  color: var(--color-red);
+  text-align: center;
+  margin-bottom: var(--space-xl);
+  position: relative;
+  z-index: 1;
+}
+
+.letter-card__content {
+  position: relative;
+  z-index: 1;
+  margin-bottom: var(--space-xl);
+}
+
+.typewriter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.letter-line {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-dark);
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity var(--transition-slow),
+    transform var(--transition-slow);
+}
+
+.letter-line.visible,
+.letter-line.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.letter-line--highlight {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--color-red);
+  font-weight: 600;
+  text-align: center;
+  margin-top: var(--space-md);
+}
+
+.letter-card__signature {
+  text-align: right;
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-gray-light);
+  position: relative;
+  z-index: 1;
+}
+
+.letter-card__signature p {
+  font-size: 0.95rem;
+  color: var(--color-dark);
+  margin-bottom: var(--space-xs);
+}
+
+.letter-card__author {
+  font-family: var(--font-script);
+  font-size: 1.5rem;
+  color: var(--color-red);
+}
+
+@media (min-width: 768px) {
+  .letter-card {
+    padding: var(--space-3xl);
+  }
+
+  .letter-card__title {
+    font-size: 2.5rem;
+  }
+
+  .letter-line {
+    font-size: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .letter-line {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,99 @@
+/* ═══════════════════════════════════════════════════════
+   JUEGO SECTION
+   ═══════════════════════════════════════════════════════ */
+
+.game-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: var(--color-white);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-gray-light);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.game-question {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: var(--space-xl);
+  line-height: 1.3;
+}
+
+.game-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-md);
+  position: relative;
+  min-height: 60px;
+}
+
+#btnYes {
+  transition: transform var(--transition-base);
+}
+
+#btnYes:hover {
+  transform: scale(1.08);
+}
+
+#btnNo {
+  position: relative;
+  transition: transform var(--transition-fast);
+}
+
+.game-success {
+  animation: scaleIn 0.5s ease forwards;
+  padding: var(--space-lg);
+}
+
+.game-success h3 {
+  font-family: var(--font-script);
+  font-size: 2rem;
+  color: var(--color-red);
+  margin-bottom: var(--space-md);
+}
+
+.game-success p {
+  font-size: 1.05rem;
+  color: var(--color-dark);
+  margin-bottom: var(--space-lg);
+}
+
+.success-hearts {
+  font-size: 3rem;
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@media (min-width: 768px) {
+  .game-question {
+    font-size: 2.25rem;
+  }
+
+  .game-success h3 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #btnYes,
+  #btnNo {
+    transition: none;
+  }
+
+  #btnYes:hover {
+    transform: none;
+  }
+
+  .game-success {
+    animation: none;
+  }
+
+  .success-hearts {
+    animation: none;
+  }
+}

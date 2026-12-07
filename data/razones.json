@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "icon": "😊",
+        "title": "Tu sonrisa",
+        "description": "Ilumina cualquier día gris. Es mi lugar favorito en el mundo.",
+        "metaphor": "Como los faros de un auto en la noche, tu sonrisa me guía."
+    },
+    {
+        "id": 2,
+        "icon": "💪",
+        "title": "Tu fortaleza",
+        "description": "Admiro cómo enfrentas todo. Eres más fuerte de lo que crees.",
+        "metaphor": "Tienes la resistencia de un motor V8, nunca te rindes."
+    },
+    {
+        "id": 3,
+        "icon": "🎨",
+        "title": "Tu creatividad",
+        "description": "La forma en que ves el mundo me inspira cada día.",
+        "metaphor": "Como un diseñador de autos, creas belleza en todo."
+    },
+    {
+        "id": 4,
+        "icon": "🤗",
+        "title": "Tus abrazos",
+        "description": "Mi lugar seguro. Mi hogar. Mi todo.",
+        "metaphor": "Tus abrazos son como el mejor asiento de un auto deportivo."
+    },
+    {
+        "id": 5,
+        "icon": "🎵",
+        "title": "Tu voz",
+        "description": "Mi canción favorita, la que nunca me canso de escuchar.",
+        "metaphor": "Tu voz suena mejor que el motor de un Ferrari."
+    },
+    {
+        "id": 6,
+        "icon": "✨",
+        "title": "Tu forma de ser",
+        "description": "Auténtica, única, irrepetible. Solo tú.",
+        "metaphor": "Eres un modelo edición limitada, no hay otro igual."
+    },
+    {
+        "id": 7,
+        "icon": "🧠",
+        "title": "Tu inteligencia",
+        "description": "Me encanta cómo piensas y resuelves las cosas.",
+        "metaphor": "Tu mente es como una computadora de auto de F1."
+    },
+    {
+        "id": 8,
+        "icon": "👀",
+        "title": "Tus ojos",
+        "description": "Podría perderme en ellos por toda la eternidad.",
+        "metaphor": "Tus ojos brillan más que los faros LED de un auto de lujo."
+    },
+    {
+        "id": 9,
+        "icon": "🦋",
+        "title": "Las mariposas",
+        "description": "Aún me provocas esas mariposas en el estómago como el primer día.",
+        "metaphor": "Cada vez que te veo, mi corazón acelera como un auto en la recta."
+    },
+    {
+        "id": 10,
+        "icon": "🛡️",
+        "title": "Tu protección",
+        "description": "Me haces sentir segura y cuidada en todo momento.",
+        "metaphor": "Eres mi airbag, mi protección en cada curva de la vida."
+    },
+    {
+        "id": 11,
+        "icon": "😂",
+        "title": "Tu sentido del humor",
+        "description": "Nadie me hace reír como tú, ni siquiera lo intentas y ya me tienes riendo.",
+        "metaphor": "Tus chistes son como un turbo, me dan energía instantánea."
+    },
+    {
+        "id": 12,
+        "icon": "🌙",
+        "title": "Las noches juntos",
+        "description": "Hablar contigo hasta quedarme dormida es mi rutina favorita.",
+        "metaphor": "Nuestras noches son como un viaje en carretera bajo las estrellas."
+    },
+    {
+        "id": 13,
+        "icon": "☕",
+        "title": "Los detalles",
+        "description": "Esos pequeños gestos que demuestran que piensas en mí.",
+        "metaphor": "Tus detalles son como el combustible premium que me mantiene activa."
+    },
+    {
+        "id": 14,
+        "icon": "🎯",
+        "title": "Tu determinación",
+        "description": "Cuando te propones algo, no hay quien te detenga.",
+        "metaphor": "Tienes la determinación de un piloto en la última vuelta."
+    },
+    {
+        "id": 15,
+        "icon": "🤝",
+        "title": "Tu lealtad",
+        "description": "Sé que siempre estás en mi esquina, pase lo que pase.",
+        "metaphor": "Eres mi copiloto, siempre en el asiento de al lado."
+    },
+    {
+        "id": 16,
+        "icon": "🌻",
+        "title": "Tu bondad",
+        "description": "Tienes un corazón de oro que enamora a todos.",
+        "metaphor": "Tu bondad es como un faro que ilumina a todos los que te rodean."
+    },
+    {
+        "id": 17,
+        "icon": "🎮",
+        "title": "Tus pasiones",
+        "description": "Me encanta verte emocionado con las cosas que te gustan.",
+        "metaphor": "Tu pasión es como la velocidad máxima de un auto deportivo."
+    },
+    {
+        "id": 18,
+        "icon": "🧩",
+        "title": "Encajamos perfecto",
+        "description": "Como dos piezas de un rompecabezas, nos complementamos.",
+        "metaphor": "Somos como motor y transmisión, perfectos juntos."
+    },
+    {
+        "id": 19,
+        "icon": "🚀",
+        "title": "Mis metas",
+        "description": "Me impulsas a ser una mejor persona cada día.",
+        "metaphor": "Eres el turbo que impulsa mis sueños hacia adelante."
+    },
+    {
+        "id": 20,
+        "icon": "🎁",
+        "title": "Eres un regalo",
+        "description": "La vida me dio el mejor regalo al ponerte en mi camino.",
+        "metaphor": "Eres como encontrar un auto clásico en perfecto estado."
+    },
+    {
+        "id": 21,
+        "icon": "🏠",
+        "title": "Mi hogar",
+        "description": "No importa dónde estemos, contigo estoy en casa.",
+        "metaphor": "Contigo, cualquier lugar es mi garaje favorito."
+    },
+    {
+        "id": 22,
+        "icon": "🔮",
+        "title": "Nuestro futuro",
+        "description": "Todo lo que imagino para mi futuro, te incluye a ti.",
+        "metaphor": "Nuestro futuro es como una carretera infinita llena de aventuras."
+    },
+    {
+        "id": 23,
+        "icon": "👑",
+        "title": "Eres mi rey",
+        "description": "Te mereces el mundo entero y yo quiero dártelo.",
+        "metaphor": "Eres el rey de mi corazón, mi piloto número uno."
+    },
+    {
+        "id": 24,
+        "icon": "💖",
+        "title": "Simplemente tú",
+        "description": "No necesito una razón específica, te amo por quien eres.",
+        "metaphor": "Te amo como se ama un auto clásico: sin razón, solo por pasión."
+    },
+    {
+        "id": 25,
+        "icon": "🌧️",
+        "title": "Días lluviosos",
+        "description": "Haces que incluso el clima aburrido sea una aventura juntos.",
+        "metaphor": "Contigo, hasta un día lluvioso es un viaje emocionante."
+    },
+    {
+        "id": 26,
+        "icon": "🍕",
+        "title": "Compartir comida",
+        "description": "Aunque a veces no quieras darme un bocado, me encanta compartir contigo.",
+        "metaphor": "Compartir contigo es como compartir el volante en un viaje largo."
+    },
+    {
+        "id": 27,
+        "icon": "🎬",
+        "title": "Nuestras series",
+        "description": "Ver contigo esa serie que ambos amamos es mi plan perfecto.",
+        "metaphor": "Nuestras noches de series son como una carrera de resistencia."
+    },
+    {
+        "id": 28,
+        "icon": "🤫",
+        "title": "Nuestros secretos",
+        "description": "Ese lenguaje solo nuestro que nadie más entiende.",
+        "metaphor": "Nuestros secretos son como el código de un motor único."
+    },
+    {
+        "id": 29,
+        "icon": "🌍",
+        "title": "Mi mundo",
+        "description": "Literalmente, eres mi mundo entero, Chocomilk.",
+        "metaphor": "Eres mi mundo, mi circuito, mi pista favorita."
+    },
+    {
+        "id": 30,
+        "icon": "♾️",
+        "title": "Por siempre",
+        "description": "Porque mi amor por ti no tiene fecha de caducidad.",
+        "metaphor": "Mi amor por ti es como un motor bien cuidado: dura para siempre."
+    }
+]
